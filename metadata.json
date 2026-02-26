@@ -1,0 +1,5 @@
+{
+  "name": "Civic Sense Kids",
+  "description": "An interactive app for Indian school kids to learn civic sense through stories, games, and voice activities.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
